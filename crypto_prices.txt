@@ -1,3 +1,3 @@
-# Última atualização: 2026-12-31 19:38:05 UTC
-BTC: 49343.20
-ETH: 1588.92
+# Última atualização: 2026-12-31 19:43:10 UTC
+BTC: 49371.20
+ETH: 1589.04
